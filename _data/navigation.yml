@@ -1,9 +1,7 @@
 main:
-  - title: "Posts"
+  - title: "Research"
+    url: /research/
+  - title: "Musings"
     url: /posts/
-  - title: "Categories"
-    url: /categories/
-  - title: "Tags"
-    url: /tags/
   - title: "About"
     url: /about/

@@ -87,7 +87,7 @@ focus on turbulent multiphase flows.
 <hr>
 
 <div style="display: flex; align-items: center; gap: 20px; margin: 25px 0;">
-  <div style="flex: 0 0 35%;">
+  <div style="flex: 0 0 25%;">
     <a href="{{ '/research/ddi/' | relative_url }}">
       <img src="{{ '/assets/images/ddi_thumbnail.jpg' | relative_url }}"
            alt="Double-Diffusive Instability"

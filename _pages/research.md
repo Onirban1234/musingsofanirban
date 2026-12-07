@@ -247,7 +247,7 @@ focus on turbulent multiphase flows.
   <div>
     <h3>
       <a href="{{ '/research/slb/' | relative_url }}">
-        Mechanical Engineering and Product Development — SLB
+        Mechanical Engineering and Product Development - SLB
       </a>
     </h3>
 

@@ -20,6 +20,16 @@ We develop a three-dimensional residual encoder-decoder network
 to predict subgrid interfacial area density and introduce a
 physics-informed loss function derived from fractal interface theory.
 
+<figure>
+  <img src="{{ '/assets/images/Architecture.svg' | relative_url }}"
+       alt="Residual encoder-decoder architecture"
+       style="width: 100%;">
+  <figcaption>
+    Three-dimensional residual encoder–decoder architecture
+    for subgrid interfacial area prediction.
+  </figcaption>
+</figure>
+
 ### Key Findings
 
 - Improved out-of-distribution generalization in data-scarce regimes.

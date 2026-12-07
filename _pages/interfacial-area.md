@@ -21,7 +21,7 @@ to predict subgrid interfacial area density and introduce a
 physics-informed loss function derived from fractal interface theory.
 
 <figure>
-  <img src="{{ '/assets/images/Architecture.svg' | relative_url }}"
+  <img src="{{ '/assets/images/Architecture.png' | relative_url }}"
        alt="Residual encoder-decoder architecture"
        style="width: 100%;">
   <figcaption>

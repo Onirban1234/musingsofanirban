@@ -203,3 +203,32 @@ focus on turbulent multiphase flows.
     <p><i>Université Laval, Canada | Summer 2018</i></p>
   </div>
 </div>
+
+<div style="display: flex; align-items: center; gap: 20px; margin-bottom: 30px;">
+
+  <a href="{{ '/research/droplet-deformation/' | relative_url }}"
+     style="flex: 0 0 30%;">
+    <img src="{{ '/assets/images/droplet_thumbnail.jpg' | relative_url }}"
+         alt="Surfactant-Laden Droplet Deformation"
+         style="width: 100%; border-radius: 6px;">
+  </a>
+
+  <div>
+    <h3>
+      <a href="{{ '/research/droplet-deformation/' | relative_url }}">
+        Interfacial Slip and Deformation of Surfactant-Laden Droplets
+      </a>
+    </h3>
+    <p>
+      Analytical modeling of surfactant-laden droplet deformation
+      using asymptotic perturbation theory, investigating the
+      interplay between interfacial slip, Marangoni stresses,
+      and emulsion rheology.
+    </p>
+    <p style="font-size: 0.85em;">
+      <em>Physics of Fluids (2018)</em> |
+      <a href="https://doi.org/10.1063/1.5022619">Publication</a>
+    </p>
+  </div>
+
+</div>

@@ -36,3 +36,14 @@ physics-informed loss function derived from fractal interface theory.
 - Reduced prediction error variance and nonphysical predictions.
 - Demonstrated that the effectiveness of physical constraints
   depends on the underlying flow physics.
+
+  ### Publication
+
+**A. Bhattacharjee**, L. H. Hatashita, and S. S. Jain.
+
+"Learning subgrid interfacial area in two-phase flows
+with regime-dependent inductive biases."
+
+Submitted to *Physical Review Fluids* (2026).
+
+[Preprint](https://arxiv.org/abs/2604.23946){: .btn .btn--primary}

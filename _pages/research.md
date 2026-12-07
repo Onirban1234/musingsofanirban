@@ -30,6 +30,7 @@ focus on turbulent multiphase flows.
       Fractal-based physical constraints for learning unresolved
       interfacial structures in multiphase turbulence.
     </p>
+    <p><i>Submitted to Physical Review Fluids, 2026</i></p>
   </div>
 
 </div>

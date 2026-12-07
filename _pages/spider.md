@@ -29,6 +29,18 @@ The approach leverages physical principles such as symmetry,
 locality, and smoothness to constrain the search space and
 identify physically meaningful mathematical relationships.
 
+$$
+\frac{\partial\mathbf{u}}{\partial t}
++(\mathbf{u}\cdot\nabla)\mathbf{u}
+=-\frac{\nabla p}{\rho}
++\nu\nabla^2\mathbf{u}
++\gamma\kappa\nabla\phi
+$$
+
+$$
+\nabla\cdot\mathbf{u}=0
+$$
+
 ### Research Objectives
 
 - Discover interpretable physical relationships directly

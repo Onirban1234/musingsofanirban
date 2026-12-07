@@ -60,15 +60,26 @@ focus on turbulent multiphase flows.
 
 <hr>
 
+<hr>
+
 <div style="margin: 25px 0;">
   <h3 style="margin-top: 0;">
     <a href="{{ '/research/spider/' | relative_url }}">
       Data-Driven Physics Discovery in Multiphase Turbulence
     </a>
   </h3>
+  <div style="background: #f5f7fa; padding: 15px; border-radius: 6px; overflow-x: auto; text-align: center;">
+    \[
+    \frac{\partial\mathbf{u}}{\partial t}
+    +(\mathbf{u}\cdot\nabla)\mathbf{u}
+    =-\frac{\nabla p}{\rho}
+    +\nu\nabla^2\mathbf{u}
+    +\gamma\kappa\nabla\phi
+    \]
+  </div>
   <p>
     Physics-constrained sparse regression for discovering
-    interpretable governing relationships directly from
+    interpretable governing equations directly from
     incompressible two-phase turbulent flow data.
   </p>
 </div>

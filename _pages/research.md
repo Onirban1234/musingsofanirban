@@ -119,3 +119,27 @@ focus on turbulent multiphase flows.
   turbulence, hydrodynamic instabilities, and interfacial
   fluid mechanics.
 </p>
+
+<div style="display: flex; align-items: center; gap: 20px; margin: 25px 0;">
+  <div style="flex: 0 0 35%;">
+    <a href="{{ '/research/stokes-solver/' | relative_url }}">
+      <img src="{{ '/assets/images/stokes_thumbnail.png' | relative_url }}"
+           alt="Spectral Stokes solver"
+           style="width: 100%; border-radius: 6px;">
+    </a>
+  </div>
+  <div style="flex: 1;">
+    <h3 style="margin-top: 0;">
+      <a href="{{ '/research/stokes-solver/' | relative_url }}">
+        Scalable Spectral Stokes Solver for Time-Periodic Flows
+      </a>
+    </h3>
+    <p>
+      Mixed finite-element formulations and scalable spectral
+      methods for computationally efficient simulations of
+      unsteady flows in complex geometries.
+    </p>
+    <p><i>Cornell University |
+      Journal of Computational Physics, 2021</i></p>
+  </div>
+</div>

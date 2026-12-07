@@ -9,7 +9,7 @@ My research lies at the intersection of scientific machine learning,
 computational physics, and multiscale modeling, with a particular
 focus on turbulent multiphase flows.
 
-## Selected Research Projects
+## ## Ph.D. Research - Georgia Tech (2024-Present)
 
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 30px;">
 
@@ -108,3 +108,14 @@ focus on turbulent multiphase flows.
     <p><i>Journal of Fluid Mechanics, 2026 (Accepted)</i></p>
   </div>
 </div>
+
+<hr>
+
+<h2>Previous Research</h2>
+
+<p>
+  Research conducted at Cornell University, Université Laval,
+  and IIT Kharagpur, focusing on numerical methods,
+  turbulence, hydrodynamic instabilities, and interfacial
+  fluid mechanics.
+</p>

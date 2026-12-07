@@ -57,3 +57,18 @@ focus on turbulent multiphase flows.
     </p>
   </div>
 </div>
+
+<hr>
+
+<div style="margin: 25px 0;">
+  <h3 style="margin-top: 0;">
+    <a href="{{ '/research/spider/' | relative_url }}">
+      Data-Driven Physics Discovery in Multiphase Turbulence
+    </a>
+  </h3>
+  <p>
+    Physics-constrained sparse regression for discovering
+    interpretable governing relationships directly from
+    incompressible two-phase turbulent flow data.
+  </p>
+</div>

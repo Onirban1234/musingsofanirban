@@ -16,7 +16,8 @@
 title: Anirban Bhattacharjee | Research and Opinions
 email: anibhatta1240@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Mechanical Engineer with interests in Machine Learning and Fluid Mechanics
+  Scientific machine learning, computational physics,
+  fluid dynamics, and occasional musings beyond science.
 #twitter_username: username
 url: "https://Onirban1234.github.io"
 baseurl: "/musingsofanirban"
@@ -59,7 +60,7 @@ plugins:
 author:
   name   : "Anirban Bhattacharjee"
   avatar : "/assets/images/photo.jpg"
-  bio    : "Currently trying to learn how machine learning tools can be efficiently used to understand fluids, and how knowledge of the underlying physics can help improve such tools."
+  bio    : "Ph.D. student at Georgia Tech | Scientific Machine Learning, Computational Physics & Fluid Dynamics."
   links:
 #    - label: "Website"
 #      icon: "fas fa-fw fa-link"

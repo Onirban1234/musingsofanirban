@@ -1,8 +1,46 @@
 ---
 permalink: /about/
-title: "About"
+title: "About Me"
+layout: single
+author_profile: true
 ---
 
-Tempor velit sint sunt ipsum tempor enim ad qui ullamco. Est dolore anim ad velit duis dolore minim sunt aliquip amet commodo labore. Ut eu pariatur aute ea aute excepteur laborum. Esse ea esse excepteur minim mollit qui cillum excepteur ex dolore magna. Labore deserunt fugiat incididunt incididunt sint ea. Consequat dolore aute laboris quis proident quis non et est consectetur ex eiusmod sit culpa.
+I am a Ph.D. student in Mechanical Engineering at the Georgia
+Institute of Technology, working at the intersection of scientific
+machine learning, computational physics, and fluid dynamics.
 
-Cupidatat ea do et in excepteur in. Ad nostrud ut est esse eu duis ea sunt eiusmod. Aliquip tempor veniam sint elit fugiat. Velit incididunt laboris amet incididunt labore dolore irure velit excepteur commodo deserunt laborum. Consectetur eu fugiat veniam veniam Lorem labore magna eiusmod. Ea occaecat reprehenderit pariatur consectetur minim labore ut aliquip.
+Prior to joining Georgia Tech, I worked as a Mechanical Engineer
+at Schlumberger (SLB). I received my M.S. in Mechanical Engineering
+from Cornell University and my bachelor's degree from IIT Kharagpur.
+
+## Research Interests
+
+I am broadly interested in understanding complex physical systems
+through a combination of mathematical modeling, high-fidelity
+numerical simulations, and machine learning.
+
+My current research interests include:
+
+- Scientific machine learning and physics-informed learning
+- Geometric deep learning and equivariant architectures
+- Neural operators and generative models for physical systems
+- Data-driven discovery of governing equations
+- Multiscale modeling and turbulence closures
+- Computational fluid dynamics and multiphase flows
+- High-performance scientific computing
+
+I am particularly interested in how our understanding of physics
+can inform the design of machine learning algorithms, and conversely,
+how machine learning can help uncover previously unknown physics.
+
+## Beyond Research
+
+Outside of research, I enjoy exploring philosophy, literature,
+music, and world cinema. I am particularly drawn to existential
+philosophy, progressive and experimental music, and Iranian
+and Japanese cinema.
+
+I also enjoy running, cycling, hiking, playing soccer, and
+practicing meditation. These pursuits provide a balance to my
+academic life and an opportunity to explore the world beyond
+science and engineering.

@@ -83,3 +83,28 @@ focus on turbulent multiphase flows.
     incompressible two-phase turbulent flow data.
   </p>
 </div>
+
+<hr>
+
+<div style="display: flex; align-items: center; gap: 20px; margin: 25px 0;">
+  <div style="flex: 0 0 35%;">
+    <a href="{{ '/research/ddi/' | relative_url }}">
+      <img src="{{ '/assets/images/ddi_thumbnail.jpg' | relative_url }}"
+           alt="Double-Diffusive Instability"
+           style="width: 100%; border-radius: 6px;">
+    </a>
+  </div>
+  <div style="flex: 1;">
+    <h3 style="margin-top: 0;">
+      <a href="{{ '/research/ddi/' | relative_url }}">
+        Computational Investigation of Double-Diffusive Instability
+      </a>
+    </h3>
+    <p>
+      High-resolution direct numerical simulations of
+      double-diffusive convection, experimental validation,
+      and physical analysis of finger growth and scalar transport.
+    </p>
+    <p><i>Journal of Fluid Mechanics, 2026 (Accepted)</i></p>
+  </div>
+</div>

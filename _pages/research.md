@@ -11,8 +11,6 @@ focus on turbulent multiphase flows.
 
 ## Selected Research Projects
 
-### [Physics-Informed Machine Learning for Multiscale Turbulent Flows]({{ '/research/interfacial-area/' | relative_url }})
-
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 30px;">
 
   <a href="{{ '/research/interfacial-area/' | relative_url }}" 

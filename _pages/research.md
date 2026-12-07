@@ -235,35 +235,44 @@ focus on turbulent multiphase flows.
 
 ## Industrial R&D and Product Development
 
-<div style="margin-bottom: 30px;">
+<div style="display: flex; align-items: center; gap: 20px; margin-bottom: 30px;">
 
-  <h3>
-    <a href="{{ '/research/slb/' | relative_url }}">
-      Mechanical Engineering and Product Development - SLB
-    </a>
-  </h3>
+  <a href="{{ '/research/slb/' | relative_url }}"
+     style="flex: 0 0 30%;">
+    <img src="{{ '/assets/images/slb_thumbnail.png' | relative_url }}"
+         alt="SLB Industrial Research and Product Development"
+         style="width: 100%; border-radius: 6px;">
+  </a>
 
-  <p style="font-size: 0.9em;">
-    <em>Houston, TX | 2021–2024</em>
-  </p>
+  <div>
+    <h3>
+      <a href="{{ '/research/slb/' | relative_url }}">
+        Mechanical Engineering and Product Development — SLB
+      </a>
+    </h3>
 
-  <p>
-    Industrial research and engineering in downhole flow
-    control, solid-liquid separation, and chemical dispersion,
-    resulting in a granted US patent, contributions to a
-    commercial product, and a first-author conference paper.
-  </p>
+    <p style="font-size: 0.9em;">
+      <em>Houston, TX | 2021–2024</em>
+    </p>
 
-  <p style="font-size: 0.85em;">
-    <a href="https://patents.google.com/patent/US12000259B2/en">
-      US Patent
-    </a> |
-    <a href="https://www.slb.com/products-and-services/innovating-in-oil-and-gas/completions/artificial-lift/electrical-submersible-pumps/sand-fallback-shield">
-      Commercial Product
-    </a> |
-    <a href="https://onepetro.org/SPEATCE/proceedings-abstract/23ATCE/23ATCE/D021S014R004/535494">
-      SPE ATCE 2023
-    </a>
-  </p>
+    <p>
+      Industrial research and engineering in downhole flow
+      control, solid-liquid separation, and chemical dispersion,
+      resulting in a granted US patent, contributions to a
+      commercial product, and a first-author conference paper.
+    </p>
+
+    <p style="font-size: 0.85em;">
+      <a href="https://patents.google.com/patent/US12000259B2/en">
+        US Patent
+      </a> |
+      <a href="https://www.slb.com/products-and-services/innovating-in-oil-and-gas/completions/artificial-lift/electrical-submersible-pumps/sand-fallback-shield">
+        Commercial Product
+      </a> |
+      <a href="https://onepetro.org/SPEATCE/proceedings-abstract/23ATCE/23ATCE/D021S014R004/535494">
+        SPE ATCE 2023
+      </a>
+    </p>
+  </div>
 
 </div>

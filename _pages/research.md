@@ -169,3 +169,37 @@ focus on turbulent multiphase flows.
     <p><i>Cornell University | Master's Thesis, 2021</i></p>
   </div>
 </div>
+
+<hr>
+
+<hr>
+
+<div style="display: flex; align-items: center; gap: 20px; margin: 25px 0;">
+  <div style="flex: 0 0 35%;">
+    <a href="{{ '/research/saffman-taylor/' | relative_url }}">
+      <img src="{{ '/assets/images/Viscous_fingering_instability.jpg' | relative_url }}"
+           alt="Viscous fingering in a Hele-Shaw channel"
+           style="width: 100%; border-radius: 6px;">
+    </a>
+    <p style="font-size: 0.60em; text-align: center; margin-top: 5px;">
+      Illustration:
+      <a href="https://commons.wikimedia.org/wiki/File:Viscous_fingering_instability.jpg">
+        Jlaw98
+      </a> /
+      <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>
+    </p>
+  </div>
+  <div style="flex: 1;">
+    <h3 style="margin-top: 0;">
+      <a href="{{ '/research/saffman-taylor/' | relative_url }}">
+        Saffman–Taylor Instability in Viscoplastic Fluids
+      </a>
+    </h3>
+    <p>
+      Experimental investigation of viscous fingering
+      in yield-stress fluids through approximately 600
+      experiments and quantitative image analysis.
+    </p>
+    <p><i>Université Laval, Canada | Summer 2018</i></p>
+  </div>
+</div>

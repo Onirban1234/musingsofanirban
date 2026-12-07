@@ -68,7 +68,7 @@ focus on turbulent multiphase flows.
       Data-Driven Physics Discovery in Multiphase Turbulence
     </a>
   </h3>
-  <div style="background: #f5f7fa; padding: 15px; border-radius: 6px; overflow-x: auto; text-align: center;">
+  <div style="background: transparent; padding: 5px; overflow-x: auto; text-align: center;">
     \[
     \frac{\partial\mathbf{u}}{\partial t}
     +(\mathbf{u}\cdot\nabla)\mathbf{u}

@@ -33,3 +33,27 @@ focus on turbulent multiphase flows.
   </div>
 
 </div>
+
+<hr>
+
+<div style="display: flex; align-items: center; gap: 20px; margin: 25px 0;">
+  <div style="flex: 0 0 35%;">
+    <a href="{{ '/research/mflowdb/' | relative_url }}">
+      <img src="{{ '/assets/images/mflowdb_thumbnail.png' | relative_url }}"
+           alt="MFlowDB"
+           style="width: 100%; border-radius: 6px;">
+    </a>
+  </div>
+  <div style="flex: 1;">
+    <h3 style="margin-top: 0;">
+      <a href="{{ '/research/mflowdb/' | relative_url }}">
+        MFlowDB: A High-Fidelity Multi-Regime Database for Multiphase Flows
+      </a>
+    </h3>
+    <p>
+      An 80 TB scientific database spanning over 10,000 realizations
+      and 80,000 snapshots for multiphase flow research and
+      scientific machine learning.
+    </p>
+  </div>
+</div>

@@ -9,7 +9,7 @@ My research lies at the intersection of scientific machine learning,
 computational physics, and multiscale modeling, with a particular
 focus on turbulent multiphase flows.
 
-## ## Ph.D. Research - Georgia Tech (2024-Present)
+## Ph.D. Research - Georgia Tech (2024-Present)
 
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 30px;">
 

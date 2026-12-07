@@ -144,3 +144,28 @@ focus on turbulent multiphase flows.
       Journal of Computational Physics, 2021</i></p>
   </div>
 </div>
+
+<hr>
+
+<div style="display: flex; align-items: center; gap: 20px; margin: 25px 0;">
+  <div style="flex: 0 0 35%;">
+    <a href="{{ '/research/particle-clustering/' | relative_url }}">
+      <img src="{{ '/assets/images/particle_thumbnail.png' | relative_url }}"
+           alt="Inertial particle clustering"
+           style="width: 100%; border-radius: 6px;">
+    </a>
+  </div>
+  <div style="flex: 1;">
+    <h3 style="margin-top: 0;">
+      <a href="{{ '/research/particle-clustering/' | relative_url }}">
+        Dynamics of Finite-Density Inertial Particles in Turbulence
+      </a>
+    </h3>
+    <p>
+      Analytical and numerical investigation of inertial particle
+      clustering and dispersion using dynamical systems theory
+      and Lyapunov exponents.
+    </p>
+    <p><i>Cornell University | Master's Thesis, 2021</i></p>
+  </div>
+</div>

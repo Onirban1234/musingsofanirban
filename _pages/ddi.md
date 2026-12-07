@@ -18,15 +18,6 @@ This collaborative experimental and computational study
 investigates the mechanisms governing finger growth,
 secondary instabilities, and scalar transport.
 
-<figure>
-  <img src="{{ '/assets/images/ddi_thumbnail.jpg' | relative_url }}"
-       alt="Three-dimensional simulation of double-diffusive instability"
-       style="width: 100%;">
-  <figcaption>
-    Direct numerical simulation of finger-type convection
-    in double-diffusive instability.
-  </figcaption>
-</figure>
 
 ### Computational Methodology
 

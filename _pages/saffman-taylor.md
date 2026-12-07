@@ -33,8 +33,6 @@ channel geometry.
 - Conducted approximately 600 experiments involving the
   displacement of viscoplastic Carbopol solutions by air
   in rectangular Hele–Shaw channels.
-- Investigated the influence of injection velocity,
-  channel width, and gap thickness on finger morphology.
 - Performed high-speed imaging and quantitative image
   processing to characterize finger widths.
 
